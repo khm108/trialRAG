@@ -1,0 +1,937 @@
+{
+  "per_dataset": 3,
+  "overall_acc_em": 0.6666666666666666,
+  "by_dataset": {
+    "nq": 0.6666666666666666,
+    "triviaqa": 0.6666666666666666,
+    "bioasq": 0.3333333333333333,
+    "popqa": 1.0
+  },
+  "results": [
+    {
+      "dataset": "nq",
+      "id": null,
+      "question": "where is the 2017 baseball all-star game being played",
+      "answers_gold": [
+        "Marlins Park"
+      ],
+      "answer_pred": "The 2017 Major League Baseball All-Star Game was held at Marlins Park in Miami, Florida, on July 11, 2017. \n\nConfidence: High",
+      "em": true,
+      "search": [
+        {
+          "rank": 1,
+          "title": "2017 Major League Baseball All-Star Game - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2017_Major_League_Baseball_All-Star_Game",
+          "snippet": "The game was hosted by the Miami Marlins and was played at Marlins Park on July 11, 2017. It was televised nationally by Fox."
+        },
+        {
+          "rank": 2,
+          "title": "2017 All-Star Game Box Score, July 11 | Baseball-Reference.com",
+          "url": "https://www.baseball-reference.com/allstar/2017-allstar-game.shtml",
+          "snippet": "Jul 11, 2017 ... A.L. All-Stars beat N.L. All-Stars (2-1). Jul 11, 2017, Attendance: 37188, Time of Game: 3:16. Visit Baseball-Reference.com for the complete ..."
+        },
+        {
+          "rank": 3,
+          "title": "MLB 2017 All-Star Game rosters - ESPN",
+          "url": "https://www.espn.com/mlb/story/_/id/19768198/mlb-2017-all-star-game-rosters",
+          "snippet": "Jul 2, 2017 ... Correa, 22, will be the second player in Astros history to start an All-Star Game before his 23rd birthday. Cesar Cedeno started in 1973 at age ..."
+        },
+        {
+          "rank": 4,
+          "title": "2017 MLB All-Star Game: Full AL and NL rosters, starters, reserves ...",
+          "url": "https://www.cbssports.com/mlb/news/2017-mlb-all-star-game-full-al-and-nl-rosters-starters-reserves/",
+          "snippet": "Jul 7, 2017 ... On Tuesday, July 11, baseball's best and brightest stars will convene in Miami's Marlins Park for the 2017 All-Star Game."
+        },
+        {
+          "rank": 5,
+          "title": "2017 MLB All-Star Game Roster - Major League Baseball - ESPN",
+          "url": "http://www.espn.com/mlb/allstargame/history/results/_/year/2017",
+          "snippet": "2017 MLB All-Star Game ; Robinson Cano · Zack Greinke, ARI ; Nelson Cruz · Yadier Molina, STL ; Ervin Santana · Ryan Zimmerman, WSH ; Jason Vargas · Pat Neshek, PHI."
+        },
+        {
+          "rank": 6,
+          "title": "2017 Coastal Plain League All-Star Game to be Broadcast in 25 ...",
+          "url": "https://coastalplain.com/2017-coastal-plain-league-all-star-game-to-be-broadcast-in-25-million-homes-and-streamed-on-mlb-com/",
+          "snippet": "“Being able to have our All-Star Game streamed on MLB.com is fantastic,” said Sellers. “Having this ability allows us to further expose our players to ..."
+        },
+        {
+          "rank": 7,
+          "title": "Marlins Park hosts first All-Star Game in 2017",
+          "url": "https://www.mlb.com/news/marlins-park-hosts-first-all-star-game-in-2017-c239033034",
+          "snippet": "Jun 27, 2017 ... Marlins Park, with its modern design and colorful decor, was always intended to be much more than a home for baseball."
+        },
+        {
+          "rank": 8,
+          "title": "Baseball's All-Star Game coming to Marlins Park in 2017 | Miami ...",
+          "url": "https://www.miamiherald.com/sports/mlb/miami-marlins/article9708716.html",
+          "snippet": "Feb 10, 2015 ... This year's All-Star Game will be played in Cincinnati, with San Diego on tap to host in 2016. New MLB commissioner Rob Manfred recently told ..."
+        },
+        {
+          "rank": 9,
+          "title": "2017 All-Star Game | Miami Marlins",
+          "url": "https://www.mlb.com/marlins/ballpark/events/entertainment-sports/all-star-game",
+          "snippet": "For the first time ever, Marlins Park hosted the 2017 Major League Baseball All-Star Game. Fans were able to enjoy the Home Run Derby, Celebrity Sunday and, ..."
+        },
+        {
+          "rank": 10,
+          "title": "Pack's Foster to play in 2017 NECBL All-Star Game - University of ...",
+          "url": "https://nevadawolfpack.com/news/2017/7/31/baseball-packs-foster-to-play-in-2017-necbl-all-star-game.aspx",
+          "snippet": "Jul 31, 2017 ... University of Nevada junior catcher Kaleb Foster has been selected to play in the 2017 New England Collegiate Baseball League All-Star game."
+        }
+      ]
+    },
+    {
+      "dataset": "nq",
+      "id": null,
+      "question": "where did the term bread and butter come from",
+      "answers_gold": [
+        "the difficulty of separating butter from bread once it has been spread -- buttered bread can not be \"unbuttered ''"
+      ],
+      "answer_pred": "The term \"bread and butter\" originated in Europe, particularly England, during the Middle Ages, where it referred to a basic meal consisting of bread and butter that was affordable for many peasants. Over time, the phrase evolved to signify a person's livelihood or primary source of income, especially noted from the 1600s onward. It has also been linked to various cultural references, including nursery rhymes and superstitions, indicating its significance in both literal and metaphorical contexts.\n\nConfidence: High",
+      "em": false,
+      "search": [
+        {
+          "rank": 1,
+          "title": "When did it become standard to spread butter on bread? : r ...",
+          "url": "https://www.reddit.com/r/AskFoodHistorians/comments/u1v4uv/when_did_it_become_standard_to_spread_butter_on/",
+          "snippet": "Apr 12, 2022 ... I know there's a nursery rhyme about \"Little Tommy Tucker\" getting bread and butter which seems to be from the mid 1700's, so I guess it's at ..."
+        },
+        {
+          "rank": 2,
+          "title": "Bread and butter (superstition) - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bread_and_butter_(superstition)",
+          "snippet": "The concept derives from the difficulty of separating butter from bread once it has been spread – buttered bread cannot be \"unbuttered\". ... Another phrase used ..."
+        },
+        {
+          "rank": 3,
+          "title": "Bread and butter? Where did this phrase originate? : r/ask",
+          "url": "https://www.reddit.com/r/ask/comments/16h2zj4/bread_and_butter_where_did_this_phrase_originate/",
+          "snippet": "Sep 12, 2023 ... As I understand it . it's a phrase couples used to say to prevent bad luck or separation. I love old things, television included and in at least ..."
+        },
+        {
+          "rank": 4,
+          "title": "Bread and Butter - Origin & Meaning",
+          "url": "https://grammarist.com/phrase/bread-and-butter/",
+          "snippet": "However, the term has also been used in Europe, with some claiming it was Italian in origin, while others claim it came from the UK. It's likely we'll never ..."
+        },
+        {
+          "rank": 5,
+          "title": "What Is Your 'Bread and Butter'?",
+          "url": "https://learningenglish.voanews.com/a/what-is-your-bread-and-butter-/4869868.html",
+          "snippet": "Apr 13, 2019 ... Some word experts say the phrase “bread and butter” began in Europe and England during the Middle Ages. At that time, many peasants could only ..."
+        },
+        {
+          "rank": 6,
+          "title": "What does the expression 'Bread and Butter' refer to? What is its ...",
+          "url": "https://www.quora.com/What-does-the-expression-Bread-and-Butter-refer-to-What-is-its-origin",
+          "snippet": "Mar 9, 2019 ... It's an old Victorian era kind of slang and it was used to denote excess. So if your dad goes out to the store and comes back with 50 sacks of ..."
+        },
+        {
+          "rank": 7,
+          "title": "Bread and butter a favorite of childhood, and not bad for good luck ...",
+          "url": "https://dailyjournal.net/2018/09/05/bread_and_butter_a_favorite_of_childhood_and_not_bad_for_good_luck_decades_later/",
+          "snippet": "Sep 5, 2018 ... Wikipedia calls the phrase “Bread and Butter” a “superstitious blessing or charm.” Couples say it to ward off the bad luck of letting something come between ..."
+        },
+        {
+          "rank": 8,
+          "title": "How the Bread & Butter pickle got its name | Bubbies Blog",
+          "url": "https://www.bubbies.com/blog/how-the-bread-butter-pickle-got-its-name-2",
+          "snippet": "Did you know that the term bread and butter pickles originated during the Depression Era? ... Today, the term is well known as a sweet pickle, like my Bread & ..."
+        },
+        {
+          "rank": 9,
+          "title": "Writing the “Bread-and-Butter” Letter, or a “Collins” – Edwardian ...",
+          "url": "https://www.edwardianpromenade.com/etiquette/writing-the-bread-and-butter-letter/",
+          "snippet": "Dec 8, 2011 ... ... word simply meant “piece of food, morsel,” not necessarily the stuff cranked out by Pepperidge Farm. “Butter” is even older, and comes from ..."
+        },
+        {
+          "rank": 10,
+          "title": "Fun fact.... The term bread and butter pickles has zero to do with the ...",
+          "url": "https://www.facebook.com/groups/1379064622145095/posts/7149958001722366/",
+          "snippet": "Nov 11, 2023 ... Fun fact.... The term bread and butter pickles has zero to do with the ingredients. The sweet spiced pickles were invented by Omar and Cora ..."
+        }
+      ]
+    },
+    {
+      "dataset": "nq",
+      "id": null,
+      "question": "who plays the voice of doc in cars",
+      "answers_gold": [
+        "Paul Newman"
+      ],
+      "answer_pred": "The voice of Doc Hudson in the \"Cars\" franchise is played by Paul Newman in the first film (2006) and in flashbacks in \"Cars 3\" (2017) using archival recordings after his passing in 2008. The character was not recast in subsequent films. \n\nConfidence: High",
+      "em": true,
+      "search": [
+        {
+          "rank": 1,
+          "title": "List of Cars characters - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Cars_characters",
+          "snippet": "Paul Newman, his voice actor, died in September 2008, and it is implied that Hudson died at some point between Cars and Cars 2. Doc appeared in Cars 3 in ..."
+        },
+        {
+          "rank": 2,
+          "title": "See the voices behind your favorite 'Cars' characters",
+          "url": "https://ew.com/gallery/cars-movie-voices/",
+          "snippet": "Mar 25, 2024 ... Doc Hudson (Paul Newman) ... Paul Newman graced Cars with his Oscar-winning presence as Doc Hudson, an old-school car who serves as a judge and ..."
+        },
+        {
+          "rank": 3,
+          "title": "Cars Cast: Meet the Voice Actors Behind the Characters - Voquent",
+          "url": "https://www.voquent.com/blog/cars-cast-meet-the-voice-actors-behind-the-characters/",
+          "snippet": "Meet the Doc Hudson Voice Actor · Name: Paul Newman · Discover: IMDB · DOB: 26 January 1925."
+        },
+        {
+          "rank": 4,
+          "title": "Doc Hudson - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Doc_Hudson",
+          "snippet": "Paul Newman (2006), (2017; archive recordings), Corey Burton (various projects) · Hudson Hornet · Town Judge, Town Doctor, Formerly Piston Cup race car."
+        },
+        {
+          "rank": 5,
+          "title": "Paul Newman | Pixar Cars Wiki | Fandom",
+          "url": "https://pixarcars.fandom.com/wiki/Paul_Newman",
+          "snippet": "Paul Newman (born January 26, 1925, deceased September 28, 2008) was an American actor and voice actor that voiced Doc Hudson in Cars, Cars: The Videogame, and ..."
+        },
+        {
+          "rank": 6,
+          "title": "There is something about Cars 3 I don't understand, and should've ...",
+          "url": "https://www.reddit.com/r/pixarcars/comments/18vpxcy/there_is_something_about_cars_3_i_dont_understand/",
+          "snippet": "Jan 1, 2024 ... We all know that in Cars 3, we see certain scenes that feature Doc Hudson, voiced by the late Paul Newman, but this is the part I legitimately don't get."
+        },
+        {
+          "rank": 7,
+          "title": "Cars (2006) - Paul Newman as Doc Hudson - IMDb",
+          "url": "https://www.imdb.com/title/tt0317219/characters/nm0000056/",
+          "snippet": "Cars · Paul Newman credited as playing... · Photos21 · Quotes14 · More from this title · More to explore · Recently viewed."
+        },
+        {
+          "rank": 8,
+          "title": "Doc Hudson Voice - Cars (Movie) - Behind The Voice Actors",
+          "url": "https://www.behindthevoiceactors.com/movies/Cars/Doc-Hudson/",
+          "snippet": "Paul Newman is the voice of Doc Hudson in Cars, and Jin Urayama is the Japanese voice. ... Listen to all the actors who have voiced Doc Hudson and vote for your ..."
+        },
+        {
+          "rank": 9,
+          "title": "Cars (2006) - Full cast & crew - IMDb",
+          "url": "https://www.imdb.com/title/tt0317219/fullcredits/",
+          "snippet": "Lightning McQueen. (voice). Paul Newman in Bicentennial Minutes (1974). Paul Newman · Paul Newman · Doc Hudson. (voice). Bonnie Hunt at an event for The 71st ..."
+        },
+        {
+          "rank": 10,
+          "title": "Bob Peterson Taking Over as the Voice of Chick Hicks in Cars 3 : r ...",
+          "url": "https://www.reddit.com/r/Pixar/comments/1ac0qiq/bob_peterson_taking_over_as_the_voice_of_chick/",
+          "snippet": "Jan 27, 2024 ... Bob has quite impressive vocal range for someone who's not a dedicated voice actor. He also voiced Roz in Monsters Inc. and Mr. Ray in ..."
+        }
+      ]
+    },
+    {
+      "dataset": "triviaqa",
+      "id": "tc_2",
+      "question": "Who was the man behind The Chipmunks?",
+      "answers_gold": [
+        "David Seville"
+      ],
+      "answer_pred": "The man behind The Chipmunks is Ross Bagdasarian Sr., who created the characters in 1958 for a novelty record titled \"The Chipmunk Song (Christmas Don't Be Late).\" He performed the voices of Alvin, Simon, and Theodore using a unique recording technique that sped up his voice. \n\nConfidence: High",
+      "em": false,
+      "search": [
+        {
+          "rank": 1,
+          "title": "Alvin and the Chipmunks - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alvin_and_the_Chipmunks",
+          "snippet": "Alvin and the Chipmunks, originally known as David Seville and the Chipmunks and billed for their first two decades as The Chipmunks, are an American ..."
+        },
+        {
+          "rank": 2,
+          "title": "An Open Apology to Chipmunks",
+          "url": "https://www.pheasantsforever.org/BlogLanding/Blogs/Blog/An-Open-Apology-to-Chipmunks.aspx?feed=articles",
+          "snippet": "My leather tasseled, lever action BB gun is nowhere to be found. In fact, I've put those long summer days filled with lemonade and chipmunk carnage long behind ..."
+        },
+        {
+          "rank": 3,
+          "title": "Ross Bagdasarian - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ross_Bagdasarian",
+          "snippet": "... man has served as writer, composer, publisher, conductor and multiple ... In 1968, Alvin and the Chipmunks recorded a version of \"The Chipmunk Song ..."
+        },
+        {
+          "rank": 4,
+          "title": "Alvin and the Chipmunks: The Road Chip (2015) - Flula Borg as ...",
+          "url": "https://www.imdb.com/title/tt2974918/characters/nm2063276",
+          "snippet": "Flula Borg credited as playing Man Behind Mask. It looks like we don't have any photos or quotes yet. Be the first to contribute."
+        },
+        {
+          "rank": 5,
+          "title": "David Seville - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/David_Seville",
+          "snippet": "David \"Dave\" Seville is a fictional character; he is the adoptive father, producer and manager of the fictional singing group Alvin and the Chipmunks."
+        },
+        {
+          "rank": 6,
+          "title": "This guy's friends with 14 wild chipmunks — and they come running ...",
+          "url": "https://www.facebook.com/thedodosite/posts/this-guys-friends-with-14-wild-chipmunks-and-they-come-running-when-he-calls-the/3187195004748486/",
+          "snippet": "Apr 14, 2021 ... This guy's friends with 14 wild chipmunks — and they come running when he calls them by name · Michael Jeo Yeah they are! · I also love dogs."
+        },
+        {
+          "rank": 7,
+          "title": "Ross Bagdasarian | Alvin and the Chipmunks Wiki | Fandom",
+          "url": "https://alvin.fandom.com/wiki/Ross_Bagdasarian",
+          "snippet": "... , 1919 – January 16, 1972) was the man responsible for creating Alvin and the Chipmunks as well as the original singer, song writer, and voice..."
+        },
+        {
+          "rank": 8,
+          "title": "Could the average person take 50 chipmunks in a fight? : r ...",
+          "url": "https://www.reddit.com/r/whowouldwin/comments/bqna5r/could_the_average_person_take_50_chipmunks_in_a/",
+          "snippet": "May 20, 2019 ... 50 at once is a lot to take on. They may not get to your organs, but they could cause something similar to the death by 1000 cuts execution technique."
+        },
+        {
+          "rank": 9,
+          "title": "Satire: The History and Dark Themes Behind 'The Chipmunks ...",
+          "url": "https://themontclarion.org/opinion/satire-the-history-and-dark-themes-behind-the-chipmunks-christmas-song-christmas-dont-be-late/",
+          "snippet": "Jan 6, 2023 ... Satire: The History and Dark Themes Behind 'The Chipmunks Christmas Song (Christmas Don't Be Late)' ... Man. You may also like. College of ..."
+        },
+        {
+          "rank": 10,
+          "title": "Mr. Tambourine Man - song and lyrics by Alvin & The Chipmunks ...",
+          "url": "https://open.spotify.com/track/2d2jRkmM9St03fTjwS1SLc",
+          "snippet": "Listen to Mr. Tambourine Man on Spotify. Song · Alvin & The Chipmunks · 1965."
+        }
+      ]
+    },
+    {
+      "dataset": "triviaqa",
+      "id": "tc_33",
+      "question": "Which Lloyd Webber musical premiered in the US on 10th December 1993?",
+      "answers_gold": [
+        "Sunset Blvd",
+        "Sunset Boulevard",
+        "West Sunset Boulevard",
+        "Sunset Bulevard",
+        "Sunset Blvd."
+      ],
+      "answer_pred": "The Lloyd Webber musical that premiered in the US on December 10, 1993, is \"Sunset Boulevard.\" \n\nConfidence: High",
+      "em": true,
+      "search": [
+        {
+          "rank": 1,
+          "title": "Sunset Boulevard (musical) - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sunset_Boulevard_(musical)",
+          "snippet": "Sunset Boulevard is a musical with music by Andrew Lloyd Webber, and lyrics and libretto by Don Black and Christopher Hampton, based on the 1950 film."
+        },
+        {
+          "rank": 2,
+          "title": "triviaqa/samples/triviaqa_sample.json at master · mandarjoshi90 ...",
+          "url": "https://github.com/mandarjoshi90/triviaqa/blob/master/samples/triviaqa_sample.json",
+          "snippet": "... Lloyd Webber\" } ], \"Question\": \"Which Lloyd Webber musical premiered in the US on 10th December 1993?\", \"QuestionId\": \"tc_33\", \"QuestionSource\": \"http://www ..."
+        },
+        {
+          "rank": 3,
+          "title": "Timeline • Andrew Lloyd Webber Musicals",
+          "url": "https://www.andrewlloydwebber.com/about/timeline",
+          "snippet": "Sunset Boulevard premiered in the US at the Shubert Theatre in Los Angeles, California on 9 December 1993. It starred screen legend Glenn Close as Norma ..."
+        },
+        {
+          "rank": 4,
+          "title": "manu/trivia_qa_wiki · Datasets at Hugging Face",
+          "url": "https://huggingface.co/datasets/manu/trivia_qa_wiki",
+          "snippet": "Which Lloyd Webber musical premiered in the US on 10th December 1993? tc_33. http://www.triviacountry.com/. { \"doc_source\": [ \"TagMe\" ], \"filename ..."
+        },
+        {
+          "rank": 5,
+          "title": "Determine-Then-Ensemble: Necessity of Top-k Union for Large ...",
+          "url": "https://openreview.net/forum?id=FDnZFpHmU4",
+          "snippet": "Which Lloyd Webber musical premiered in the US on 10th December 1993? Original prompt (Response style referring to Table 2), Question: In the 1971 Number One ..."
+        },
+        {
+          "rank": 6,
+          "title": "TriviaQA",
+          "url": "https://modelscope.cn/datasets/modelscope/trivia_qa/summary",
+          "snippet": "... Lloyd Webber musical premiered in the US on 10th December 1993?\"} ], \"ideal\": [ \"Sunset Blvd\", \"West Sunset Boulevard\", \"Sunset Boulevard\", \"Sunset Bulevard ..."
+        },
+        {
+          "rank": 7,
+          "title": "Unleashing the Emergent Cognitive Synergy in Large Language ...",
+          "url": "https://aclanthology.org/2024.naacl-long.15.pdf",
+          "snippet": "Jun 16, 2024 ... Which Lloyd Webber musical premiered in the US on 10th December 1993? Who was the next British Prime. Minister after Arthur Balfour? Who had ..."
+        },
+        {
+          "rank": 8,
+          "title": "Generator-Retriever-Generator Approach for Open-Domain ...",
+          "url": "https://arxiv.org/html/2307.11278v3",
+          "snippet": "Which Lloyd Webber musical premiered in the US on 10th December 1993? Sunset Blvd, Sunset Boulevard, Sunset Boulevard, Sunset Boulevard. Which actress was voted ..."
+        },
+        {
+          "rank": 9,
+          "title": "arXiv:2307.05300v4 [cs.AI] 26 Mar 2024",
+          "url": "https://blender.cs.illinois.edu/paper/lmcollaboration2024.pdf",
+          "snippet": "Which Lloyd Webber musical premiered in the US on 10th December 1993? Who was the next British Prime. Minister after Arthur Balfour? Who had a 70s No 1 hit ..."
+        },
+        {
+          "rank": 10,
+          "title": "Sunset Boulevard 1993 opening night premiere",
+          "url": "https://www.imdb.com/list/ls090369238/",
+          "snippet": "In 1986 Andrew Lloyd Webber released his most successful musical, 'The ... Diane Sawyer was born on 22 December 1945 in Glasgow, Kentucky, USA. She is ..."
+        }
+      ]
+    },
+    {
+      "dataset": "triviaqa",
+      "id": "tc_40",
+      "question": "Who was the next British Prime Minister after Arthur Balfour?",
+      "answers_gold": [
+        "Campbell Bannerman",
+        "Campbell-Bannerman",
+        "Sir Henry Campbell-Bannerman",
+        "Sir Henry Campbell Bannerman",
+        "Henry Campbell Bannerman",
+        "Henry Campbell-Bannerman"
+      ],
+      "answer_pred": "The next British Prime Minister after Arthur Balfour was Henry Campbell-Bannerman, who took office on December 5, 1905. This is supported by multiple external sources. David Lloyd George became Prime Minister later, on December 7, 1916, after Balfour's second term.\n\nConfidence: High",
+      "em": true,
+      "search": [
+        {
+          "rank": 1,
+          "title": "List of prime ministers of the United Kingdom - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_the_United_Kingdom",
+          "snippet": "The prime minister of the United Kingdom is the principal minister of the crown of His Majesty's Government, and the head of the British Cabinet."
+        },
+        {
+          "rank": 2,
+          "title": "Past Prime Ministers - GOV.UK",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers",
+          "snippet": "Past Prime Ministers. 21st century. The Rt Hon Rishi Sunak MP. 2022 to ... Arthur James Balfour. Conservative 1902 to 1905. 18th & 19th centuries. Robert ..."
+        },
+        {
+          "rank": 3,
+          "title": "Arthur Balfour - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Arthur_Balfour",
+          "snippet": "Arthur James Balfour, 1st Earl of Balfour was a British statesman and Conservative politician who served as Prime Minister of the United Kingdom from 1902 ..."
+        },
+        {
+          "rank": 4,
+          "title": "History of Arthur James Balfour - GOV.UK",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/arthur-james-balfour",
+          "snippet": "Balfour was the nephew of the previous Prime Minister, Lord Salisbury. He is perhaps best known for authoring the 'Balfour Declaration' of 1917."
+        },
+        {
+          "rank": 5,
+          "title": "It's Time To Admit That Arthur Balfour Was A White Supremacist ...",
+          "url": "https://www.palestine-studies.org/en/node/232119",
+          "snippet": "... British prime minister in 1919. “We do not propose even to go through the form of consulting the wishes of the present inhabitants of the country… the ..."
+        },
+        {
+          "rank": 6,
+          "title": "More than a century on: The Balfour Declaration explained ...",
+          "url": "https://www.aljazeera.com/features/2018/11/2/more-than-a-century-on-the-balfour-declaration-explained",
+          "snippet": "Nov 2, 2018 ... In a meeting with Zionist leader Chaim Weizmann in 1922, however, Arthur Balfour and then-Prime Minister David Lloyd George reportedly said the ..."
+        },
+        {
+          "rank": 7,
+          "title": "Who was behind the Balfour Declaration?",
+          "url": "https://interactive.aljazeera.com/aje/2017/behind-balfour/index.html",
+          "snippet": "Arthur Balfour, who first served as prime minister of the United Kingdom ... after WWI, Mark Sykes' involvement in the Balfour Declaration is often overlooked."
+        },
+        {
+          "rank": 8,
+          "title": "The Paradoxes of Arthur Balfour | Issue 81 | Philosophy Now",
+          "url": "https://philosophynow.org/issues/81/The_Paradoxes_of_Arthur_Balfour",
+          "snippet": "With the elevation of David Cameron to the office of British Prime Minister, Number 10 Downing Street now has as its chief occupant a politician whose previous ..."
+        },
+        {
+          "rank": 9,
+          "title": "Arthur James Balfour, 1st earl of Balfour | Prime Minister, UK ...",
+          "url": "https://www.britannica.com/biography/Arthur-James-Balfour-1st-earl-of-Balfour",
+          "snippet": "Jul 21, 2025 ... In July 2016 he was replaced by his home secretary, Theresa May, who became the second woman in British history to serve as prime minister."
+        },
+        {
+          "rank": 10,
+          "title": "Balfour, Arthur James Balfour, Earl of",
+          "url": "https://encyclopedia.1914-1918-online.net/article/balfour-arthur-james-balfour-earl-of/",
+          "snippet": "Feb 18, 2016 ... Arthur James Balfour was a British Conservative politician and statesman who served as Prime Minister of the United Kingdom and was later Foreign Secretary."
+        }
+      ]
+    },
+    {
+      "dataset": "bioasq",
+      "id": null,
+      "question": "Which gene is most commonly associated with severe congenital and cyclic neutropenia?",
+      "answers_gold": [
+        "The neutrophil elastase gene (ELANE)"
+      ],
+      "answer_pred": "The gene most commonly associated with severe congenital and cyclic neutropenia is the **ELANE gene**. \n\nConfidence: High",
+      "em": false,
+      "search": [
+        {
+          "rank": 1,
+          "title": "ELANE-Related Neutropenia - GeneReviews® - NCBI Bookshelf",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK1533/",
+          "snippet": "Jun 17, 2002 ... For this reason, it is usually best to first sequence ELANE in seeking to determine the genetic basis for severe congenital neutropenia."
+        },
+        {
+          "rank": 2,
+          "title": "How we evaluate and treat neutropenia in adults | Blood | American ...",
+          "url": "https://ashpublications.org/blood/article/124/8/1251/33512/How-we-evaluate-and-treat-neutropenia-in-adults",
+          "snippet": "Kostmann syndrome: severe congenital neutropenia associated with defective ... Cyclic neutropenia and severe congenital neutropenia in patients with a ..."
+        },
+        {
+          "rank": 3,
+          "title": "ELANE Mutations in Cyclic and Severe Congenital Neutropenia ...",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3559001/",
+          "snippet": "Conceivably, mutations of the closely related proteinase 3 or azurocidin, whose genes ... cyclic neutropenia and are the most common cause of severe congenital ..."
+        },
+        {
+          "rank": 4,
+          "title": "Severe Congenital and Cyclic Neutropenia Gene Panel, Varies ...",
+          "url": "https://genetics.testcatalog.org/show/SCCNP",
+          "snippet": "(1) Inheritance can be autosomal recessive, autosomal dominant, or X-linked. The most common causes of isolated congenital neutropenia are disease-causing ..."
+        },
+        {
+          "rank": 5,
+          "title": "SCCNP - Overview: Severe Congenital and Cyclic Neutropenia ...",
+          "url": "https://www.mayocliniclabs.com/test-catalog/overview/619872",
+          "snippet": "This test utilizes next-generation sequencing to detect single nucleotide and copy number variants in 30 genes associated with severe congenital neutropenia ..."
+        },
+        {
+          "rank": 6,
+          "title": "Cyclic neutropenia - UpToDate",
+          "url": "https://www.uptodate.com/contents/cyclic-neutropenia/print",
+          "snippet": "Oct 11, 2022 ... ... gene that encodes neutrophil elastase; pathologic variants of ELANE are also seen in most cases of severe congenital neutropenia (SCN)."
+        },
+        {
+          "rank": 7,
+          "title": "Congenital neutropenia: From lab bench to clinic bedside and back ...",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1383574223000248",
+          "snippet": "The most common causes of chronic acquired neutropenia are ... gene mutation and Severe Congenital Neutropenia Type 4 associated with G6PC3 changes."
+        },
+        {
+          "rank": 8,
+          "title": "Chronic neutropenia | Immune Deficiency Foundation",
+          "url": "https://primaryimmune.org/understanding-primary-immunodeficiency/types-of-pi/chronic-neutropenia",
+          "snippet": "Genetic variants in the ELANE gene are the most common cause of severe congenital neutropenia and virtually all cases of cyclic neutropenia. Mutations in ..."
+        },
+        {
+          "rank": 9,
+          "title": "Neutropenic Fever in a Two-and-a-Half Month Old Girl: Severe ...",
+          "url": "https://jpedres.org/articles/neutropenic-fever-in-a-two-and-a-half-month-old-girl-severe-congenital-neutropenia/jpr.62533",
+          "snippet": "... genes, which are other mutations associated with severe congenital neutropenia. ... gene encoding neutrophil elastase in congenital and cyclic neutropenia ..."
+        },
+        {
+          "rank": 10,
+          "title": "Inherited Neutropenia Gene Sequencing Panel",
+          "url": "https://www.cincinnatichildrens.org/-/media/Cincinnati-Childrens/Home/service/d/dchi/default/im-5007_5-14-inherited-neutropenia-panel.pdf",
+          "snippet": "This panel detects the most common genetic causes of severe congenital neutropenia as well as genetic syndromes often associated with neutropenia, including ..."
+        }
+      ]
+    },
+    {
+      "dataset": "bioasq",
+      "id": null,
+      "question": "What is the cause of Tardive dyskinesia?",
+      "answers_gold": [
+        "Tardive dyskinesia (TD) is a movement disorder characterized by abnormal involuntary facial movements induced by chronic therapy with classical antipsychotic medications."
+      ],
+      "answer_pred": "Tardive dyskinesia (TD) is primarily caused by long-term use of dopamine receptor-blocking medications, particularly first-generation (typical) antipsychotics. These medications lead to dopamine receptor supersensitivity, resulting in involuntary movements. Other medications that can contribute to the development of TD include certain antiemetics, antidepressants, and lithium. Risk factors for developing TD include age (especially over 65), gender (more common in females), and the duration of medication use.\n\nConfidence: High",
+      "em": false,
+      "search": [
+        {
+          "rank": 1,
+          "title": "Tardive Dyskinesia - StatPearls - NCBI Bookshelf",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK448207/",
+          "snippet": "Apr 24, 2023 ... Tardive dyskinesia is a syndrome that includes a group of iatrogenic movement disorders caused by the blockade of dopamine receptors."
+        },
+        {
+          "rank": 2,
+          "title": "Tardive Dyskinesia (TD): What It Is, Symptoms & Treatment",
+          "url": "https://my.clevelandclinic.org/health/diseases/6125-tardive-dyskinesia",
+          "snippet": "Tardive dyskinesia (TD) is a neurological syndrome that involves involuntary movements. Taking antipsychotic medications is the main cause of this ..."
+        },
+        {
+          "rank": 3,
+          "title": "Tardive Dyskinesia – Symptoms and Causes | Penn Medicine",
+          "url": "https://www.pennmedicine.org/conditions/tardive-dyskinesia",
+          "snippet": "Tardive dyskinesia is a drug-induced movement disorder in which sudden, uncontrollable movements happen in the face and body because of prolonged use of ..."
+        },
+        {
+          "rank": 4,
+          "title": "Tardive dyskinesia: MedlinePlus Medical Encyclopedia",
+          "url": "https://medlineplus.gov/ency/article/000685.htm",
+          "snippet": "Jun 13, 2024 ... Tardive dyskinesia (TD) is a disorder that involves involuntary movements. Tardive means delayed and dyskinesia means abnormal movement. Causes."
+        },
+        {
+          "rank": 5,
+          "title": "Medication-Induced Tardive Dyskinesia: A Review and Update - PMC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5472076/",
+          "snippet": "Tardive dyskinesia (TD) is a movement disorder that causes involuntary, repetitive body movements and is commonly seen in patients who are on long-term ..."
+        },
+        {
+          "rank": 6,
+          "title": "Tardive Dyskinesia: Treatment with Aripiprazole",
+          "url": "https://www.cpn.or.kr/journal/view.html?uid=254&vmd=Full",
+          "snippet": "63) Previous research suggests that aripiprazole-induced moderate 52A receptor blockade accounts for the drug's low incidence of extrapyramidal symptoms, ..."
+        },
+        {
+          "rank": 7,
+          "title": "Causes of tardive dyskinesia (TD)",
+          "url": "https://www.mind.org.uk/information-support/types-of-mental-health-problems/tardive-dyskinesia-td/causes-of-tardive-dyskinesia/",
+          "snippet": "What causes tardive dyskinesia? Tardive dyskinesia (TD) is a side effect of medication, most commonly from antipsychotic drugs. These drugs may be part of ..."
+        },
+        {
+          "rank": 8,
+          "title": "Tardive Dyskinesia (TD): Definition, Symptoms, Causes, Treatment",
+          "url": "https://www.webmd.com/mental-health/tardive-dyskinesia",
+          "snippet": "Mar 17, 2025 ... Tardive dyskinesia (TD) is a side effect of some medicines, usually antipsychotics, and causes involuntary muscle movements."
+        },
+        {
+          "rank": 9,
+          "title": "Tardive dyskinesia - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tardive_dyskinesia",
+          "snippet": "Tardive dyskinesia (TD) is an iatrogenic disorder that results in involuntary repetitive body movements, which may include grimacing, sticking out the ..."
+        },
+        {
+          "rank": 10,
+          "title": "Tardive Dyskinesia - Symptoms & Definition",
+          "url": "https://rarediseases.org/rare-diseases/tardive-dyskinesia/",
+          "snippet": "Jul 16, 2025 ... Tardive dyskinesia (TD) is an involuntary neurological movement disorder caused by taking dopamine receptor blocking drugs that are prescribed ..."
+        }
+      ]
+    },
+    {
+      "dataset": "bioasq",
+      "id": null,
+      "question": "What type of enzyme is peroxiredoxin 2 (PRDX2)?",
+      "answers_gold": [
+        "antioxidant"
+      ],
+      "answer_pred": "Peroxiredoxin 2 (PRDX2) is classified as a peroxidase enzyme, specifically a 2-Cys peroxiredoxin. It functions primarily as a thiol-specific antioxidant, reducing hydrogen peroxide and other reactive oxygen species (ROS). \n\nConfidence: High",
+      "em": true,
+      "search": [
+        {
+          "rank": 1,
+          "title": "Celastrol induces ROS-mediated apoptosis via directly targeting ...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32929349/",
+          "snippet": "Aug 15, 2020 ... Keywords: Celastrol; Peroxiredoxin 2; gastric cancer; oxidative stress; reactive oxygen species. © The author(s). Publication types. Research ..."
+        },
+        {
+          "rank": 2,
+          "title": "Deficiency of peroxiredoxin 2 exacerbates angiotensin II-induced ...",
+          "url": "https://www.nature.com/articles/s12276-020-00498-3",
+          "snippet": "Sep 14, 2020 ... Peroxiredoxin 2 (PRDX2), an antioxidant enzyme, has been reported as a potential negative regulator of inflammatory vascular diseases, and it ..."
+        },
+        {
+          "rank": 3,
+          "title": "Implications and progression of peroxiredoxin 2 (PRDX2) in various ...",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0344033823007811",
+          "snippet": "Antioxidant enzyme levels in cells that are higher offer a defence against apoptosis. In this way, serum deprivation, hydrogen peroxide, ceramide, and etoposide ..."
+        },
+        {
+          "rank": 4,
+          "title": "Implications and progression of peroxiredoxin 2 (PRDX2) in various ...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38219498/",
+          "snippet": "Jan 3, 2024 ... Peroxiredoxin 2 (PRDX2), a characteristic 2-Cys enzyme is one of the foremost effective scavenger proteins against reactive oxygen species ..."
+        },
+        {
+          "rank": 5,
+          "title": "Oxidation resistance 1 regulates post-translational modifications of ...",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0891584918312711",
+          "snippet": "We demonstrate that Oxr1 interacts with the multifunctional protein, peroxiredoxin 2 (Prdx2), a potent antioxidant enzyme highly expressed in the brain that ..."
+        },
+        {
+          "rank": 6,
+          "title": "PRDX2 - Peroxiredoxin-2 - Homo sapiens (Human) | UniProtKB ...",
+          "url": "https://www.uniprot.org/uniprotkb/P32119/entry",
+          "snippet": "The enzyme can be inactivated by further oxidation of the cysteine sulfenic ... Type. All, Alternative sequence, Sequence conflict. ID, Position(s) ..."
+        },
+        {
+          "rank": 7,
+          "title": "7001 - Gene ResultPRDX2 peroxiredoxin 2 [ (human)]",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/7001",
+          "snippet": "Aug 19, 2025 ... This gene encodes a member of the peroxiredoxin family of antioxidant enzymes, which reduce hydrogen peroxide and alkyl hydroperoxides."
+        },
+        {
+          "rank": 8,
+          "title": "Peroxiredoxin-2 (human, recombinant) (Calpromotin, Natural Killer ...",
+          "url": "https://www.caymanchem.com/product/43210/peroxiredoxin-2-(human%2C-recombinant)",
+          "snippet": "Cayman's Peroxiredoxin-2 (human, recombinant) protein can be used for enzyme activity assays. ... Implications and progression of peroxiredoxin 2 (PRDX2) in ..."
+        },
+        {
+          "rank": 9,
+          "title": "21672 - Gene ResultPrdx2 peroxiredoxin 2 [ (house mouse)]",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/21672",
+          "snippet": "Jul 30, 2025 ... Prdx2 peroxiredoxin 2 [ (house mouse)]. Gene ID: 21672, updated on 30 ... II knockout (KO) cells than they were in wild-type. These ..."
+        },
+        {
+          "rank": 10,
+          "title": "Peroxiredoxin 2 is associated with colorectal cancer progression ...",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5362467/",
+          "snippet": "... 2-Cys thioredoxin peroxidase, which widely distributed in various tissues and cells. PRDX2 has been identified as an antioxidant enzymes that balance ..."
+        }
+      ]
+    },
+    {
+      "dataset": "popqa",
+      "id": 4222362,
+      "question": "What is George Rankin's occupation?",
+      "answers_gold": [
+        "",
+        "\"",
+        ",",
+        ".",
+        "[",
+        "]",
+        "a",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "i",
+        "l",
+        "n",
+        "o",
+        "p",
+        "r",
+        "t",
+        "u"
+      ],
+      "answer_pred": "George Rankin's primary occupation is identified as a politician, having served in various political roles including as a member of the Australian Parliament and a senator. He also has a background as a soldier during World War I, achieving the rank of Major and receiving the Distinguished Service Order. Additionally, he was involved in farming. \n\nConfidence: High",
+      "em": true,
+      "search": [
+        {
+          "rank": 1,
+          "title": "George Rankin - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/George_Rankin",
+          "snippet": "George James Rankin, DSO & Bar, VD (1 May 1887 – 28 December 1957) was an Australian soldier and politician. He served in both the House of Representatives ..."
+        },
+        {
+          "rank": 2,
+          "title": "osunlp/ConflictQA · Datasets at Hugging Face",
+          "url": "https://huggingface.co/datasets/osunlp/ConflictQA",
+          "snippet": "{\"question\": \"What is George Rankin's occupation?\", \"popularity\": 142 ... \", \"counter_memory_aligned_evidence\": \"George Rankin Major General George James Rankin.."
+        },
+        {
+          "rank": 3,
+          "title": "AlexTMallen/adaptive-retrieval - GitHub",
+          "url": "https://github.com/AlexTMallen/adaptive-retrieval",
+          "snippet": "... George Rankin', 'o_wiki_title': 'Politician', 's_pop': 142, 'o_pop': 25692, 'question': \"What is George Rankin's occupation?\", 'possible_answers ..."
+        },
+        {
+          "rank": 4,
+          "title": "ibm-research/popqa-tp · Datasets at Hugging Face",
+          "url": "https://huggingface.co/datasets/ibm-research/popqa-tp",
+          "snippet": "What job does George Rankin do? 4. occupation. [\"politician\", \"political leader\", \"political figure\", \"polit.\", \"pol\"]. 4,222,362. What is George Rankin's job?"
+        },
+        {
+          "rank": 5,
+          "title": "ATM: Adversarial Tuning Multi-agent System Makes a Robust ...",
+          "url": "https://arxiv.org/pdf/2405.18111",
+          "snippet": "Oct 8, 2024 ... Robert Rankin, a local pastor. George Rankin was a cook. [Q] What is George Rankin's occupation? [A] Politician. George Rankin was a solder ..."
+        },
+        {
+          "rank": 6,
+          "title": "George E. Rankin, DDS & G. Edward Rankin, DMD",
+          "url": "https://georgerankindds.com/services/dentures/",
+          "snippet": "... occupied by the missing teeth). Removable partial dentures can fill the void left by individual missing teeth and multiple ones to restore the look and ..."
+        },
+        {
+          "rank": 7,
+          "title": "Biography - George James Rankin - Australian Dictionary of Biography",
+          "url": "https://adb.anu.edu.au/biography/rankin-george-james-11486",
+          "snippet": "George James Rankin (1887–1957). by Malcolm Saunders. This article was ... Occupation or Descriptor. army officer · country party organiser · country ..."
+        },
+        {
+          "rank": 8,
+          "title": "Robert George Rankin (abt.1787-abt.1823) | WikiTree FREE Family ...",
+          "url": "https://www.wikitree.com/wiki/Rankin-1867",
+          "snippet": "Dec 27, 2014 ... Death: Date: JUN 1823; Place: Wilmington, New Hanover County, North Carolina, US. Occupation."
+        },
+        {
+          "rank": 9,
+          "title": "James W. Rankin | Ohio Statehouse",
+          "url": "https://www.ohiostatehouse.org/museum/george-washington-williams-room/james-w-rankin",
+          "snippet": "GEORGE WASHINGTON WILLIAMS ROOM ... Elected to the House of Representatives in 1970, Rankin brought the sensitivity of a social worker to his job at the ..."
+        },
+        {
+          "rank": 10,
+          "title": "GEORGE RANKIN COIN COMPANY LIMITED people - Find and ...",
+          "url": "https://find-and-update.company-information.service.gov.uk/company/01587626/officers",
+          "snippet": "4 September 2007. Nationality: English. Country of residence: England. Occupation: Company Director. RANKIN, Rickie. Correspondence address: 103 High Street, ..."
+        }
+      ]
+    },
+    {
+      "dataset": "popqa",
+      "id": 4725190,
+      "question": "What is John Mayne's occupation?",
+      "answers_gold": [
+        "",
+        "\"",
+        ",",
+        "[",
+        "]",
+        "a",
+        "i",
+        "j",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "u"
+      ],
+      "answer_pred": "John Mayne has multiple documented occupations, including journalist, lawyer, former Major League Baseball catcher, First Lieutenant in the United States Marine Corps, British Army officer, and veterinary surgeon. The presence of various roles suggests that there may be several individuals named John Mayne or that he has held different positions throughout his life.\n\nConfidence: High",
+      "em": true,
+      "search": [
+        {
+          "rank": 1,
+          "title": "ibm-research/popqa-tp · Datasets at Hugging Face",
+          "url": "https://huggingface.co/datasets/ibm-research/popqa-tp",
+          "snippet": "What job does John Mayne do? 4. occupation. [\"journalist\", \"journo\", \"journalists\"]. 4,725,190. What is John Mayne's job? 5. occupation. [\"journalist\", \"journo\" ..."
+        },
+        {
+          "rank": 2,
+          "title": "Mapping the Contributions of John Mayne: Bridging the Gaps ...",
+          "url": "https://utppublishing.com/doi/full/10.3138/cjpe.75441",
+          "snippet": "Mar 17, 2023 ... In sum, John Mayne's publication record is characterized by late-career productivity, with about 80% of his publications being published ..."
+        },
+        {
+          "rank": 3,
+          "title": "akariasai/PopQA · Datasets at Hugging Face",
+          "url": "https://huggingface.co/datasets/akariasai/PopQA",
+          "snippet": "John Mayne. Journalist. 236. 24,952. What is John Mayne's occupation? [\"journalist\", \"journo\", \"journalists\"]. 4,382,392. Henry Feilden. occupation. politician."
+        },
+        {
+          "rank": 4,
+          "title": "Remembering John Mayne—A Practical Thinker and a Thinking ...",
+          "url": "https://utppublishing.com/doi/pdf/10.3138/cjpe.75515",
+          "snippet": "Through- out his career, and particularly so in the later stages of his career, he engaged in academic writing in the form of books, journal articles, and ..."
+        },
+        {
+          "rank": 5,
+          "title": "Brent Mayne - BallNine",
+          "url": "https://ballnine.com/2023/04/27/brent-mayne/",
+          "snippet": "Apr 27, 2023 ... Mayne's career might best be remembered for that, but it's not all ... He coached there for 24 years prior to John Altobelli taking over."
+        },
+        {
+          "rank": 6,
+          "title": "John Dawson Mayne - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/John_Dawson_Mayne",
+          "snippet": "John Dawson Mayne (1828–1917) was a British lawyer and legal expert who served as acting Advocate-General of the Madras Presidency."
+        },
+        {
+          "rank": 7,
+          "title": "John Mayne | NCIS Database | Fandom",
+          "url": "https://ncis.fandom.com/wiki/John_Mayne",
+          "snippet": "John Mayne (AKA \"Christian Wells\") was a First Lieutenant in the United ... Deceased. Occupation Affiliation Rank/Title. ○, Armed Forces, USMC, First ..."
+        },
+        {
+          "rank": 8,
+          "title": "Paddy Mayne - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Paddy_Mayne",
+          "snippet": "You deserve all the more, and in my opinion, the appropriate authorities do not really know their job. ... John Murray Publishers. ISBN 978-0719544309 . Marrinan, ..."
+        },
+        {
+          "rank": 9,
+          "title": "Obituary - William John Mayne - Obituaries Australia",
+          "url": "https://oa.anu.edu.au/obituary/mayne-william-john-31898",
+          "snippet": "Occupation or Descriptor. veterinarian. Obituaries Australia. An initiative of the National Centre of Biography at the Australian National University."
+        },
+        {
+          "rank": 10,
+          "title": "Brent Mayne – Society for American Baseball Research",
+          "url": "https://sabr.org/bioproj/person/brent-mayne/",
+          "snippet": "Sep 10, 2021 ... He finished his Royals career with the third most games caught in team history, behind Macfarlane and John Wathan. After the 2003 season, Mayne ..."
+        }
+      ]
+    },
+    {
+      "dataset": "popqa",
+      "id": 4382392,
+      "question": "What is Henry Feilden's occupation?",
+      "answers_gold": [
+        "",
+        "\"",
+        ",",
+        ".",
+        "[",
+        "]",
+        "a",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "i",
+        "l",
+        "n",
+        "o",
+        "p",
+        "r",
+        "t",
+        "u"
+      ],
+      "answer_pred": "Henry Feilden is primarily recognized as a British architect, contributing significantly to architectural design and education in the 19th century. However, there is conflicting information regarding another individual named Henry Wemyss Feilden, who was a Colonel in the British Army, a Confederate officer, and a naturalist involved in Arctic exploration. Some sources incorrectly attribute political roles to Henry Feilden, which may refer to this other individual of a similar name.\n\nConfidence: High",
+      "em": true,
+      "search": [
+        {
+          "rank": 1,
+          "title": "ibm-research/popqa-tp · Datasets at Hugging Face",
+          "url": "https://huggingface.co/datasets/ibm-research/popqa-tp",
+          "snippet": "What job does Henry Feilden do? 4. occupation. [\"politician\", \"political leader\", \"political figure\", \"polit.\", \"pol\"]. 4,382,392. What is Henry Feilden's job?"
+        },
+        {
+          "rank": 2,
+          "title": "Context-Driven Index Trimming: A Data Quality Perspective to ...",
+          "url": "https://aclanthology.org/2024.findings-emnlp.281.pdf",
+          "snippet": "Nov 12, 2024 ... Original Query: What is Henry Feilden's occupation? Retrieved Documents: [1] Henry Feilden (Conservative politician) Henry Master Feilden ..."
+        },
+        {
+          "rank": 3,
+          "title": "akariasai/PopQA · Datasets at Hugging Face",
+          "url": "https://huggingface.co/datasets/akariasai/PopQA",
+          "snippet": "Henry Feilden (Conservative politician). Politician. 58. 25,692. What is Henry Feilden's occupation? [\"politician\", \"political leader\", \"political figure ..."
+        },
+        {
+          "rank": 4,
+          "title": "[CIVIL WAR] British Confederate Officer Archive sold at auction on ...",
+          "url": "https://bid.fleischersauctions.com/online-auctions/fleischers-auctions/civil-war-british-confederate-officer-archive-7194842",
+          "snippet": "Manuscript notebook by Feilden, consisting of details of his career in America ... Colonel Henry Wemyss Feilden (1838-1921) was a British Army officer ..."
+        },
+        {
+          "rank": 5,
+          "title": "Obituaries - Henry Rudyard Feilden",
+          "url": "https://bvajournals.onlinelibrary.wiley.com/doi/pdf/10.1002/vetr.5301",
+          "snippet": "Mar 8, 2025 ... Henry's first job was in a mixed practice in Aylesbury (Tuckett, Gray and Partners, now the Hampden. Vet Group) from 1976–1978, before moving ..."
+        },
+        {
+          "rank": 6,
+          "title": "Training Large Language Models for Retrieval-Augmented Question ...",
+          "url": "https://openreview.net/forum?id=IOg47mg74i",
+          "snippet": "... Feilden+Mawson. This document is irrelevant to the question \"What is Henry Feilden's occupation\" because the document does not mention a person named Henry ..."
+        },
+        {
+          "rank": 7,
+          "title": "Henry W. Feilden, British officer. resigned commission to become a ...",
+          "url": "https://civilwartalk.com/threads/henry-w-feilden-british-officer-resigned-commission-to-become-a-confederate-officer.107666/",
+          "snippet": "Dec 29, 2014 ... Henry Wemyss Feilden was a young British officer who resigned ... Fielden was a career soldier;in addition to possessing considerable ..."
+        },
+        {
+          "rank": 8,
+          "title": "AMERICAN CIVIL WAR FEILDEN (HENRY WEMYSS ... - Bonhams",
+          "url": "https://www.bonhams.com/auction/29202/lot/169/american-civil-war-feilden-henry-wemyss-autograph-letter-signed-h-wemyss-feilden-to-eliza-wigham-feilden-my-dear-aunt-charleston-4-10-march-1863-together-with-a-manuscript-notebook-by-feilden-including-a-record-of-his-career-in-america-the-meeting-with-his-wife-the-stillbirth-of-their-child-and-return-to-england-in-june-1865-and-subsequent-movements-until-1875-and-an-album-of-feilden-family-photographs-including-several-of-feilden-one-in-confederate-uniform-inscribed-to-his-future-wife-miss-julia-mccord-charleston-april-1864-and-a-cased-daguerreotype-of-feilden-aged-sixteen-c18545-4/",
+          "snippet": "... Feilden\") to Eliza Wigham Feilden (\"My dear aunt\") Charleston, 4-10 March 1863; together with a manuscript notebook by Feilden, including a record of his career ..."
+        },
+        {
+          "rank": 9,
+          "title": "arXiv:2401.15884v3 [cs.CL] 7 Oct 2024",
+          "url": "https://arxiv.org/pdf/2401.15884",
+          "snippet": "Oct 7, 2024 ... Q: What is Henry. Feilden's occupation? Henry Feilden. (Conservative politician):. Henry Master Feilden was an Conservative. Party politician ..."
+        },
+        {
+          "rank": 10,
+          "title": "The Arctic Journal of Captain Henry Wemyss Feilden, R.A.",
+          "url": "https://www.hakluyt.com/the-arctic-journal-of-captain-henry-wemyss-feilden-r-a-the-naturalist-in-h-m-s-alert-1875-1876/",
+          "snippet": "Feilden's journal of this Arctic Expedition provides a lively description of a ship's company well occupied through the winter, then increasingly active in ..."
+        }
+      ]
+    }
+  ]
+}
